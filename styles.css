@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bangers", system-ui;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    background-image: url("img/background2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+    font-family: 'Impact', sans-serif;
+}
+
+/* Só o nome gigante atrás (trocamos p por .nome) */
+.nome {
+    position: absolute;
+    top: -30px;
+    width: 100%;
+    text-align: center;
+    color: rgb(230, 75, 180);
+    font-weight: 900;
+    font-style: italic;
+    font-size: 320px;
+    z-index: 1;
+}
+
+/* Imagem principal da personagem */
+.personagem {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 85vh;
+    width: auto;
+    z-index: 2;
+}
+
+/* Textos no canto inferior esquerdo */
+.textos {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    max-width: 300px;
+    z-index: 3;
+    color: white;
+}
+
+.subtitulo {
+    color: #facc15;
+    font-size: 16px;
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+.textos h1 {
+    margin: 5px 0;
+    font-size: 48px;
+    line-height: 0.95;
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+.descricao {
+    margin: 10px 0 0 0;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+/* Caixa que alinha os botões lado a lado */
+.buttons {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    z-index: 3;
+}
+
+/* Botões redondos com foto */
+.btn-personagem {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 3px solid white;
+    padding: 0;
+    overflow: hidden;
+    cursor: pointer;
+    background: transparent;
+    transition: transform 0.2s;
+}
+
+/* Controla o tamanho da foto DENTRO do botão */
+.btn-personagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    /* foca no rosto do personagem */
+    display: block;
+}
+
+/* Botão amarelo "Você" */
+.btn-voce {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    background-color: #facc15;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-personagem:hover,
+.btn-voce:hover {
+    transform: scale(1.1);
+}

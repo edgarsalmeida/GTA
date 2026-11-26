@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!--VERSÃO DO HTML (NOVA 5)-->
+<html lang="pt-br">
+<!-- Cabeça (head) Configurações Gerais do site-->
+
+<head>
+    <!-- Padrão Caracteres -->
+    <meta charset="UTF-8">
+    <!--COMPATIVEL COM CELULARES E COMPUTADORES-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título do site -->
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fontes Bangers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+</head>
+<!-- Tudo que eu enxergo no site -->
+
+<body>
+    <!-- Adicionamos id="nome-personagem" -->
+    <p class="nome" id="nome-personagem">LUCIA</p>
+
+    <!-- Adicionamos id="imagem-personagem" -->
+    <img class="personagem" id="imagem-personagem" src="img/lucia.png" alt="Personagem">
+
+    <div class="textos">
+        <p class="subtitulo">Selecione o seu Personagem</p>
+        <h1>Não é só <br>um Jogo.</h1>
+        <p class="descricao">Escolha uma lenda de Dev City. Ou tire uma selfie e vire uma.</p>
+    </div>
+
+    <div class="buttons">
+        <!-- Cada botão chama a função passando: (Nome, Caminho da imagem, Cor do texto) -->
+        <button class="btn-personagem" onclick="trocarPersonagem('LUCIA', 'img/lucia.png', 'rgb(230, 75, 180)')">
+            <img src="img/lucia.png" alt="Lucia">
+        </button>
+
+        <button class="btn-personagem" onclick="trocarPersonagem('JASON', 'img/jason.png', '#38bdf8')">
+            <img src="img/jason.png" alt="Jason">
+        </button>
+
+        <button class="btn-personagem" onclick="trocarPersonagem('CJ', 'img/cj.png', '#4ade80')">
+            <img src="img/cj.png" alt="CJ">
+        </button>
+
+        <button class="btn-voce">📸</button>
+    </div>
+
+    <!-- 2. Cole o JavaScript logo antes de fechar o </body> -->
+    <script>
+
+    </script>
+</body>
+<script src="scripts.js"></script>
+
+</script>
+
+</html>
